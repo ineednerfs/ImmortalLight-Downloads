@@ -1,12 +1,18 @@
 # Immortal Light
 
-## v2.16.16 automatic update
+## v2.16.21 automatic update
 
-**Already on v2.16.13 or newer?** Open the game online and stay on the title screen until it reloads. A clean v2.16.13 install needs about 696 KiB. Your saved heroes stay in place.
+**Already on v2.16.13 or newer?** Open the game online and stay on the title screen until it reloads. Check the bottom corner for **v2.16.21**. The update is about 66 MB from v2.16.13 or v2.16.16. Your saved heroes stay in place.
 
-This update adds character movement, facial expressions and NPC greetings. Attacks keep their original blade arcs, spell circles and boss warnings, with smoother highlights in motion.
+**New players** can download the full Windows ZIP below. It includes the v2.16.13 launcher and installs the latest signed game update on first launch while online.
 
-**New players** can use the v2.16.13 Windows ZIP below. It includes the automatic updater. On first launch, stay online at the title screen to get v2.16.16 or newer.
+### What's new since v2.16.16
+
+- All 18 character paths have an entrance animation. Switch heroes to start another one, or use replay to watch it again.
+- Heroes and residents have refined faces and expressions. Weapons, armor, creatures, treasure chests and scenery have more detail.
+- Skills have new animated effects, and characters settle into weapon-specific idle poses.
+- Use **+12** or **+ALL** to spend stat points on heroes and companions.
+- Press **Enter** for chat and **Tab** to switch between General and Party. Everyone in a party should update before using Party chat.
 
 ## Download Immortal Light for Windows x64
 
