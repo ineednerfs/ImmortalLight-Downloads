@@ -1,8 +1,24 @@
 # Immortal Light
 
-[**Download Immortal Light v2.16.12 for Windows x64**](https://github.com/ineednerfs/ImmortalLight-Downloads/releases/download/v2.16.12/ImmortalLight-Windows-x64-v2.16.12.zip) · [All releases](https://github.com/ineednerfs/ImmortalLight-Downloads/releases)
+## Download Immortal Light for Windows x64
 
-Extract the full ZIP into a new folder, then open **ImmortalLight.exe**. The launcher is unsigned. See **START HERE.txt** for controls, settings and save backups.
+**[New players — full game v2.16.13 (319 MiB)](https://github.com/ineednerfs/ImmortalLight-Downloads/releases/download/v2.16.13/ImmortalLight-Windows-x64-v2.16.13.zip)**
 
-To play online, choose **Play with Friends**, enter your name and use the same realm code as your friends. Select **Join realm** or **Join realm and play**, then **Invite** beside a friend to form a party. You can also play solo offline.
+Extract the full ZIP into a new folder. Open **ImmortalLight.exe** inside **Immortal Light (Windows)**. The launcher is unsigned.
 
+**[Already have v2.16.12? Enable automatic updates (36 KiB)](https://github.com/ineednerfs/ImmortalLight-Downloads/releases/download/v2.16.13/ImmortalLight-AutoUpdate-from-v2.16.12.zip)**
+
+1. Close the game. Keep your existing folder. You can back up your heroes from `%APPDATA%\ImmortalLight\Saves`.
+2. Right-click the small ZIP, choose **Extract All**, then **Browse** to the existing folder containing **ImmortalLight.exe**. Choose that folder itself.
+3. Extract, merge **resources**, and replace the matching files. Keep the other files in place.
+4. Launch **ImmortalLight.exe** and check that the title screen shows **v2.16.13** or newer. You only need the small ZIP once.
+
+## How updates work
+
+When you open the game online, stay on the title screen for a moment. The game checks for signed patches, downloads changed game files, and reloads automatically. You can play offline. If you've already started playing, the update can wait until next launch. To check manually, use **Settings → Game updates → Check now** from the title screen.
+
+## Play with friends
+
+Choose **Play with Friends**, enter your name and use the same realm code as your friends. Choose **Join realm** or **Join realm and play**. Select **Invite** beside a friend to form a party.
+
+[Release history and checksums](https://github.com/ineednerfs/ImmortalLight-Downloads/releases)
