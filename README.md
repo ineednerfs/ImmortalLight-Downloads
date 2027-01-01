@@ -1,18 +1,17 @@
 # Immortal Light
 
-## v2.16.21 automatic update
+## v2.16.35 automatic update
 
-**Already on v2.16.13 or newer?** Open the game online and stay on the title screen until it reloads. Check the bottom corner for **v2.16.21**. The update is about 66 MB from v2.16.13 or v2.16.16. Your saved heroes stay in place.
+**Already on v2.16.13 or newer?** Open Immortal Light online and stay on the title screen until the game reloads. Look for **v2.16.35** in the bottom corner. The update downloads about 135 MB from v2.16.13. Later versions reuse files you already have.
 
-**New players** can download the full Windows ZIP below. It includes the v2.16.13 launcher and installs the latest signed game update on first launch while online.
+**New players** can use the full Windows ZIP below. It contains the v2.16.13 launcher, which installs the latest signed game update when you first open it online.
 
-### What's new since v2.16.16
+### What's new since v2.16.21
 
-- All 18 character paths have an entrance animation. Switch heroes to start another one, or use replay to watch it again.
-- Heroes and residents have refined faces and expressions. Weapons, armor, creatures, treasure chests and scenery have more detail.
-- Skills have new animated effects, and characters settle into weapon-specific idle poses.
-- Use **+12** or **+ALL** to spend stat points on heroes and companions.
-- Press **Enter** for chat and **Tab** to switch between General and Party. Everyone in a party should update before using Party chat.
+- Follow 30 main-story quests across ten maps. Your choice at the first way-lamp shapes the next two encounters. Heroes already on a journey keep their current objective.
+- See active effects beside each hero’s health bar and watch timed boons appear around your party.
+- Try the new Ranger and Archer bows and Gunner weapons. Existing upgrades, damage and attack timing stay the same.
+- Look for new armor textures and fitted details on plate, cloth, mail and leather.
 
 ## Download Immortal Light for Windows x64
 
